@@ -1,0 +1,18 @@
+﻿# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment and local files
+.env
+app.db
+
+# Expo/React Native
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# System files
+.DS_Store
+Thumbs.db
